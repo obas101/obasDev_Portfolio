@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", sans-serif;
+  --color-primary: oklch(0.65 0.2 190); /* Vibrant teal for buttons */
+  --color-gray-800: oklch(0.3 0.02 240);
+  --color-gray-900: oklch(0.2 0.01 240);
+  --color-light: oklch(0.95 0.01 240);
+  --breakpoint-md: 768px;
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-display);
+}
+
+[data-theme="light"] {
+  --background: var(--color-light);
+  --text: var(--color-gray-900);
+  --card-bg: oklch(0.98 0.01 240);
+}
+
+[data-theme="dark"] {
+  --background: var(--color-gray-900);
+  --text: oklch(0.9 0.01 240);
+  --card-bg: var(--color-gray-800);
+}
+
+html, body {
+  background-color: var(--background);
+  color: var(--text);
+  transition: background-color 0.3s var(--ease-snappy), color 0.3s var(--ease-snappy);
+}

@@ -1,0 +1,97 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 600
+>>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+(YUNUSA ONIVEHU OBADOBA) Tj
+0 -20 Td
+(Senior React Developer & Team Lead) Tj
+0 -30 Td
+(Email: obadobay@gmail.com) Tj
+0 -15 Td
+(Phone: +2348062522014) Tj
+0 -15 Td
+(GitHub: github.com/obas101) Tj
+0 -15 Td
+(LinkedIn: linkedin.com/in/obas101) Tj
+0 -15 Td
+(Location: Abuja, Nigeria) Tj
+0 -30 Td
+(PROFESSIONAL SUMMARY) Tj
+0 -20 Td
+(Senior React Developer and Team Lead with over 5 years of) Tj
+0 -15 Td
+(experience in designing, developing, and maintaining web) Tj
+0 -15 Td
+(applications, specializing in React.js ecosystems.) Tj
+0 -30 Td
+(CORE COMPETENCIES) Tj
+0 -20 Td
+(• Programming Languages: JavaScript, TypeScript, Node.js) Tj
+0 -15 Td
+(• Frontend Frameworks: React.js, Vue.js, Next.js, Nuxt.js) Tj
+0 -15 Td
+(• Backend Technologies: Node.js, Express.js, GraphQL) Tj
+0 -15 Td
+(• Databases: MySQL, PostgreSQL, MongoDB) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000010 00000 n 
+0000000053 00000 n 
+0000000110 00000 n 
+0000000249 00000 n 
+0000000901 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+971
+%%EOF
