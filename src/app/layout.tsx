@@ -1,4 +1,3 @@
-// @ts-expect-error: side-effect import for global CSS without type declarations
 import './globals.css';
 import { Inter } from 'next/font/google';
 import { ThemeProvider } from 'next-themes';
